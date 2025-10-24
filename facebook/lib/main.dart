@@ -1,5 +1,6 @@
 import 'package:facebook/page/maincustom.dart';
 import 'package:facebook/page/newsfeed.dart';
+import 'package:facebook/page/notification.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.lightBlue),
       ),
-      home: const MainCustomPage(),
+      home: NotificationPage(),
     );
   }
 }
